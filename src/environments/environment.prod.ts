@@ -1,14 +1,15 @@
 // Production environment configuration
 export const environment = {
   production: true,
-  apiBaseUrl: 'https://api.yourdomain.com',  // Update with your production backend URL
+  apiBaseUrl: 'https://epavlenko.dev/api',
   apiEndpoints: {
-    createCheckoutSession: '/api/create-checkout-session',
-    createPaymentIntent: '/api/create-payment-intent',
-    getCheckoutSession: '/api/checkout-session'
+    createCheckoutSession: '/payment/create-checkout-session',
+    createPaymentIntent: '/payment/create-payment-intent',
+    getCheckoutSession: '/payment/checkout-session',
+    verifyPayment: '/payment/session/{sessionId}'
   },
   stripe: {
-    publishableKey: 'pk_live_...'  // Update with your production Stripe publishable key
+    publishableKey: 'pk_test_51T2kml2Q4szU1xK8TpJbYowOtnotgnwahoMT06RWwQd57QHksOmFyGUnKTceWeS4KhZZOWtl14WxUbUxz4zk752F00cc9TGkQH'
   }
 };
 
