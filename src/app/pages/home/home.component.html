@@ -23,10 +23,12 @@
 <section class="stats-section">
   <div class="container">
     <div class="stats-grid">
-      <div class="stat-card" *ngFor="let stat of stats; let i = index" [style.animation-delay.ms]="i * 100">
-        <div class="stat-value">{{ stat.value }}</div>
-        <div class="stat-label">{{ stat.label }}</div>
-      </div>
+      @for (stat of stats; track stat; let i = $index) {
+        <div class="stat-card" [style.animation-delay.ms]="i * 100">
+          <div class="stat-value">{{ stat.value }}</div>
+          <div class="stat-label">{{ stat.label }}</div>
+        </div>
+      }
     </div>
   </div>
 </section>
@@ -40,11 +42,13 @@
     </div>
 
     <div class="features-grid">
-      <div class="feature-card" *ngFor="let feature of features; let i = index" [style.animation-delay.ms]="i * 150">
-        <div class="feature-icon">{{ feature.icon }}</div>
-        <h3 class="feature-title">{{ feature.title }}</h3>
-        <p class="feature-description">{{ feature.description }}</p>
-      </div>
+      @for (feature of features; track feature; let i = $index) {
+        <div class="feature-card" [style.animation-delay.ms]="i * 150">
+          <div class="feature-icon">{{ feature.icon }}</div>
+          <h3 class="feature-title">{{ feature.title }}</h3>
+          <p class="feature-description">{{ feature.description }}</p>
+        </div>
+      }
     </div>
   </div>
 </section>

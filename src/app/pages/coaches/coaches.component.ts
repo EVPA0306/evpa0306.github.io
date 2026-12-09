@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 
 interface Coach {
   name: string;
@@ -12,7 +12,7 @@ interface Coach {
 
 @Component({
     selector: 'app-coaches',
-    imports: [CommonModule],
+    imports: [],
     templateUrl: './coaches.component.html',
     styleUrls: ['./coaches.component.scss']
 })

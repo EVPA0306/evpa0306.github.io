@@ -15,37 +15,39 @@
 <section class="section coaches-section">
   <div class="container">
     <div class="coaches-grid">
-      <div class="coach-card" *ngFor="let coach of coaches; let i = index" [style.animation-delay.ms]="i * 150">
-        <div class="coach-image">
-          <div class="image-placeholder">
-            <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-              <circle cx="12" cy="7" r="4"></circle>
-            </svg>
+      @for (coach of coaches; track coach; let i = $index) {
+        <div class="coach-card" [style.animation-delay.ms]="i * 150">
+          <div class="coach-image">
+            <div class="image-placeholder">
+              <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </div>
+            <div class="experience-badge">{{ coach.experience }}</div>
           </div>
-          <div class="experience-badge">{{ coach.experience }}</div>
+          <div class="coach-content">
+            <h3 class="coach-name">{{ coach.name }}</h3>
+            <p class="coach-title">{{ coach.title }}</p>
+            <div class="specialties">
+              @for (specialty of coach.specialties; track specialty) {
+                <span class="specialty-tag">
+                  {{ specialty }}
+                </span>
+              }
+            </div>
+            <p class="coach-bio">{{ coach.bio }}</p>
+            <div class="certifications">
+              <h4>Certifications</h4>
+              <ul>
+                @for (cert of coach.certifications; track cert) {
+                  <li>{{ cert }}</li>
+                }
+              </ul>
+            </div>
+          </div>
         </div>
-
-        <div class="coach-content">
-          <h3 class="coach-name">{{ coach.name }}</h3>
-          <p class="coach-title">{{ coach.title }}</p>
-
-          <div class="specialties">
-            <span class="specialty-tag" *ngFor="let specialty of coach.specialties">
-              {{ specialty }}
-            </span>
-          </div>
-
-          <p class="coach-bio">{{ coach.bio }}</p>
-
-          <div class="certifications">
-            <h4>Certifications</h4>
-            <ul>
-              <li *ngFor="let cert of coach.certifications">{{ cert }}</li>
-            </ul>
-          </div>
-        </div>
-      </div>
+      }
     </div>
   </div>
 </section>

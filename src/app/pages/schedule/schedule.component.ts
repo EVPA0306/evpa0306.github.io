@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 
 interface ScheduleRow {
   date: string;
@@ -11,7 +11,7 @@ interface ScheduleRow {
 
 @Component({
     selector: 'app-schedule',
-    imports: [CommonModule],
+    imports: [],
     templateUrl: './schedule.component.html',
     styleUrls: ['./schedule.component.scss']
 })

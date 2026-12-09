@@ -20,13 +20,15 @@
             </tr>
           </thead>
           <tbody>
-            <tr *ngFor="let row of scheduleData; let i = index" [style.animation-delay.ms]="i * 100">
-              <td class="date-cell">{{ row.date }}</td>
-              <td class="day-cell">{{ row.day }}</td>
-              <td class="group-cell">{{ row.groupA }}</td>
-              <td class="group-cell">{{ row.groupB }}</td>
-              <td class="arena-cell">{{ row.arena }}</td>
-            </tr>
+            @for (row of scheduleData; track row; let i = $index) {
+              <tr [style.animation-delay.ms]="i * 100">
+                <td class="date-cell">{{ row.date }}</td>
+                <td class="day-cell">{{ row.day }}</td>
+                <td class="group-cell">{{ row.groupA }}</td>
+                <td class="group-cell">{{ row.groupB }}</td>
+                <td class="arena-cell">{{ row.arena }}</td>
+              </tr>
+            }
           </tbody>
         </table>
       </div>

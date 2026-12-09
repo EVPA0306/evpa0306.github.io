@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 
 interface MediaItem {
   type: 'video' | 'image' | 'article';
@@ -11,7 +11,7 @@ interface MediaItem {
 
 @Component({
     selector: 'app-media',
-    imports: [CommonModule],
+    imports: [],
     templateUrl: './media.component.html',
     styleUrls: ['./media.component.scss']
 })

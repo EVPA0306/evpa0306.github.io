@@ -1,11 +1,11 @@
 import { Component, OnInit } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { RouterModule } from '@angular/router';
 import { PaymentService, PaymentProduct } from '../../services/payment.service';
 
 @Component({
     selector: 'app-pricing',
-    imports: [CommonModule, RouterModule],
+    imports: [RouterModule],
     templateUrl: './pricing.component.html',
     styleUrls: ['./pricing.component.scss']
 })

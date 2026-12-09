@@ -1,11 +1,11 @@
 import { Component, OnInit } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { RouterModule, Router, ActivatedRoute } from '@angular/router';
 import { PaymentService } from '../../services/payment.service';
 
 @Component({
     selector: 'app-payment-success',
-    imports: [CommonModule, RouterModule],
+    imports: [RouterModule],
     templateUrl: './payment-success.component.html',
     styleUrls: ['./payment-success.component.scss']
 })
