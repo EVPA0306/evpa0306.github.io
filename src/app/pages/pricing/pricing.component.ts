@@ -4,11 +4,10 @@ import { RouterModule } from '@angular/router';
 import { PaymentService, PaymentProduct } from '../../services/payment.service';
 
 @Component({
-  selector: 'app-pricing',
-  standalone: true,
-  imports: [CommonModule, RouterModule],
-  templateUrl: './pricing.component.html',
-  styleUrls: ['./pricing.component.scss']
+    selector: 'app-pricing',
+    imports: [CommonModule, RouterModule],
+    templateUrl: './pricing.component.html',
+    styleUrls: ['./pricing.component.scss']
 })
 export class PricingComponent implements OnInit {
   products: PaymentProduct[] = [];

@@ -10,11 +10,10 @@ interface MediaItem {
 }
 
 @Component({
-  selector: 'app-media',
-  standalone: true,
-  imports: [CommonModule],
-  templateUrl: './media.component.html',
-  styleUrls: ['./media.component.scss']
+    selector: 'app-media',
+    imports: [CommonModule],
+    templateUrl: './media.component.html',
+    styleUrls: ['./media.component.scss']
 })
 export class MediaComponent {
   selectedFilter = 'all';

@@ -10,11 +10,10 @@ interface ScheduleRow {
 }
 
 @Component({
-  selector: 'app-schedule',
-  standalone: true,
-  imports: [CommonModule],
-  templateUrl: './schedule.component.html',
-  styleUrls: ['./schedule.component.scss']
+    selector: 'app-schedule',
+    imports: [CommonModule],
+    templateUrl: './schedule.component.html',
+    styleUrls: ['./schedule.component.scss']
 })
 export class ScheduleComponent {
   scheduleData: ScheduleRow[] = [

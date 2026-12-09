@@ -4,11 +4,10 @@ import { RouterModule, Router, ActivatedRoute } from '@angular/router';
 import { PaymentService } from '../../services/payment.service';
 
 @Component({
-  selector: 'app-payment-success',
-  standalone: true,
-  imports: [CommonModule, RouterModule],
-  templateUrl: './payment-success.component.html',
-  styleUrls: ['./payment-success.component.scss']
+    selector: 'app-payment-success',
+    imports: [CommonModule, RouterModule],
+    templateUrl: './payment-success.component.html',
+    styleUrls: ['./payment-success.component.scss']
 })
 export class PaymentSuccessComponent implements OnInit {
   sessionId: string | null = null;

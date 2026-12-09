@@ -11,11 +11,10 @@ interface Coach {
 }
 
 @Component({
-  selector: 'app-coaches',
-  standalone: true,
-  imports: [CommonModule],
-  templateUrl: './coaches.component.html',
-  styleUrls: ['./coaches.component.scss']
+    selector: 'app-coaches',
+    imports: [CommonModule],
+    templateUrl: './coaches.component.html',
+    styleUrls: ['./coaches.component.scss']
 })
 export class CoachesComponent {
   coaches: Coach[] = [
