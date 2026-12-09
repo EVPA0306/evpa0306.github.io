@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 
 interface ScheduleRow {
@@ -10,10 +10,11 @@ interface ScheduleRow {
 }
 
 @Component({
-    selector: 'app-schedule',
-    imports: [],
-    templateUrl: './schedule.component.html',
-    styleUrls: ['./schedule.component.scss']
+  selector: 'app-schedule',
+  imports: [],
+  templateUrl: './schedule.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
+  styleUrls: ['./schedule.component.scss']
 })
 export class ScheduleComponent {
   scheduleData: ScheduleRow[] = [

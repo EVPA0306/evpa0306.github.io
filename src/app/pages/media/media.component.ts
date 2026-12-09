@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 
 interface MediaItem {
@@ -10,10 +10,11 @@ interface MediaItem {
 }
 
 @Component({
-    selector: 'app-media',
-    imports: [],
-    templateUrl: './media.component.html',
-    styleUrls: ['./media.component.scss']
+  selector: 'app-media',
+  imports: [],
+  templateUrl: './media.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
+  styleUrls: ['./media.component.scss']
 })
 export class MediaComponent {
   selectedFilter = 'all';

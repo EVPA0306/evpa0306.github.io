@@ -1,12 +1,13 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 import { FormsModule } from '@angular/forms';
 
 @Component({
-    selector: 'app-registration',
-    imports: [FormsModule],
-    templateUrl: './registration.component.html',
-    styleUrls: ['./registration.component.scss']
+  selector: 'app-registration',
+  imports: [FormsModule],
+  templateUrl: './registration.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
+  styleUrls: ['./registration.component.scss']
 })
 export class RegistrationComponent {
   formData = {

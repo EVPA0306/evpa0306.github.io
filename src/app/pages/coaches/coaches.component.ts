@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 
 interface Coach {
@@ -11,10 +11,11 @@ interface Coach {
 }
 
 @Component({
-    selector: 'app-coaches',
-    imports: [],
-    templateUrl: './coaches.component.html',
-    styleUrls: ['./coaches.component.scss']
+  selector: 'app-coaches',
+  imports: [],
+  templateUrl: './coaches.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
+  styleUrls: ['./coaches.component.scss']
 })
 export class CoachesComponent {
   coaches: Coach[] = [

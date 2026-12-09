@@ -1,13 +1,14 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 
 import { RouterModule } from '@angular/router';
 import { PaymentService, PaymentProduct } from '../../services/payment.service';
 
 @Component({
-    selector: 'app-pricing',
-    imports: [RouterModule],
-    templateUrl: './pricing.component.html',
-    styleUrls: ['./pricing.component.scss']
+  selector: 'app-pricing',
+  imports: [RouterModule],
+  templateUrl: './pricing.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
+  styleUrls: ['./pricing.component.scss']
 })
 export class PricingComponent implements OnInit {
   products: PaymentProduct[] = [];

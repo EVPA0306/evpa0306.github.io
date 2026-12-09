@@ -1,12 +1,13 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 import { RouterModule } from '@angular/router';
 
 @Component({
-    selector: 'app-footer',
-    imports: [RouterModule],
-    templateUrl: './footer.component.html',
-    styleUrls: ['./footer.component.scss']
+  selector: 'app-footer',
+  imports: [RouterModule],
+  templateUrl: './footer.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
+  styleUrls: ['./footer.component.scss']
 })
 export class FooterComponent {
   currentYear = new Date().getFullYear();
