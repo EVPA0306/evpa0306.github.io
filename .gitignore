@@ -44,3 +44,6 @@ __screenshots__/
 Thumbs.db
 *.md
 .github/*.md
+
+# VM deploy settings (server IP, key path)
+.deploy.env

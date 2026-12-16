@@ -8,6 +8,7 @@
     "build:prod": "ng build --configuration production --base-href=/",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
+    "deploy:vm": "bash scripts/deploy-vm.sh",
     "deploy": "ng build --configuration production --base-href=/ && npx angular-cli-ghpages --dir=dist/sport-app"
   },
   "private": true,
